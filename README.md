@@ -16,15 +16,31 @@
 
 ## 📚 题解目录
 
-按学习顺序整理。点击中文题名打开原题，点击解法查看 C++ 源码。
+按[力扣 Hot 100](https://leetcode.cn/studyplan/top-100-liked/) 的顺序排列。点击题名打开原题，点击解法查看源码。
 
-| 题号 | 题目 | English title | 解法与源码 |
-| ---: | :--- | :--- | :--- |
-| 49 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | Group Anagrams | [字符计数](solutions/0049-group-anagrams-frequency.cpp) · [排序 + 哈希表](solutions/0049-group-anagrams-sorted-key.cpp) |
-| 128 | [最长连续序列](https://leetcode.cn/problems/longest-consecutive-sequence/) | Longest Consecutive Sequence | [哈希集合](solutions/0128-longest-consecutive-sequence.cpp) |
-| 283 | [移动零](https://leetcode.cn/problems/move-zeroes/) | Move Zeroes | [同向双指针](solutions/0283-move-zeroes.cpp) |
-| 11 | [盛最多水的容器](https://leetcode.cn/problems/container-with-most-water/) | Container With Most Water | [相向双指针](solutions/0011-container-with-most-water.cpp) |
-| 3 | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | Longest Substring Without Repeating Characters | [滑动窗口](solutions/0003-longest-substring-without-repeating-characters.cpp) |
+### 哈希
+
+| 顺序 | 题号 | 题目 | English title | 解法与源码 |
+| ---: | ---: | :--- | :--- | :--- |
+| 01 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | Two Sum | 待收录 |
+| 02 | 49 | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | Group Anagrams | [字符计数](solutions/0049-group-anagrams-frequency.cpp) · [排序 + 哈希表](solutions/0049-group-anagrams-sorted-key.cpp) |
+| 03 | 128 | [最长连续序列](https://leetcode.cn/problems/longest-consecutive-sequence/) | Longest Consecutive Sequence | [哈希集合](solutions/0128-longest-consecutive-sequence.cpp) |
+
+### 双指针
+
+| 顺序 | 题号 | 题目 | English title | 解法与源码 |
+| ---: | ---: | :--- | :--- | :--- |
+| 04 | 283 | [移动零](https://leetcode.cn/problems/move-zeroes/) | Move Zeroes | [同向双指针](solutions/0283-move-zeroes.cpp) |
+| 05 | 11 | [盛最多水的容器](https://leetcode.cn/problems/container-with-most-water/) | Container With Most Water | [相向双指针](solutions/0011-container-with-most-water.cpp) |
+| 06 | 15 | [三数之和](https://leetcode.cn/problems/3sum/) | 3Sum | 待收录 |
+| 07 | 42 | [接雨水](https://leetcode.cn/problems/trapping-rain-water/) | Trapping Rain Water | 待收录 |
+
+### 滑动窗口
+
+| 顺序 | 题号 | 题目 | English title | 解法与源码 |
+| ---: | ---: | :--- | :--- | :--- |
+| 08 | 3 | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | Longest Substring Without Repeating Characters | [滑动窗口](solutions/0003-longest-substring-without-repeating-characters.cpp) |
+| 09 | 438 | [找到字符串中所有字母异位词](https://leetcode.cn/problems/find-all-anagrams-in-a-string/) | Find All Anagrams in a String | 待收录 |
 
 <a id="notes"></a>
 
